@@ -11,7 +11,8 @@ A aplicação apresenta informações sobre os membros da tripulação de forma 
 ## 🚀 Acesse o projeto
 
 🔗 Projeto online:
-https://joaovitorgoncalvessantos1.github.io/Mugiwara/
+https://joaovitorgoncalvessantos1.github.io/mugiwaras/
+
 
 ---
 
